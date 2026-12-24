@@ -11,8 +11,8 @@ on:
         default: false
 
 env:
-  # The trmnlp image the tests run in. Pin a release (trmnl/trmnlp:v0.17.0) to keep runs repeatable.
-  TRMNLP_IMAGE: trmnl/trmnlp:latest
+  # The trmnlp image the tests run in. v0.35.3 fails text that is not cut off; go back to latest once that is fixed.
+  TRMNLP_IMAGE: trmnl/trmnlp:v0.35.2
 
 jobs:
   lint:

@@ -4,8 +4,8 @@
 # Use this opportunity to set up environment variables, install dependencies, etc.
 #
 
-# Add a tag to stay on one release, v0.22.0 or later: trmnl/trmnlp:v0.22.0
-IMAGE=trmnl/trmnlp
+# v0.35.3 fails text that is not cut off; drop the tag once that is fixed.
+IMAGE=trmnl/trmnlp:v0.35.2
 
 # Saved on the PATH as `trmnlp`, this script is what `command -v trmnlp` finds: not a gem.
 GEM="$(command -v trmnlp)"
