@@ -2,6 +2,8 @@
 
 The open tasks of your [Vikunja](https://vikunja.io) as a calm checklist on [TRMNL](https://trmnl.com) e-paper displays, the most pressing first.
 
+**[Install on TRMNL](https://trmnl.com/recipes/vikunja-tasks-537779)**
+
 ![Full layout](docs/full.png)
 
 | Portrait | TRMNL X | Half (vertical) |
